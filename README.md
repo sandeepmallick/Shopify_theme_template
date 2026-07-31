@@ -1,4 +1,4 @@
-# OnlineBookDeals Shopify Theme
+# Shopify Theme
 
 This repository contains the custom Shopify theme for **OnlineBookDeals**.
 
